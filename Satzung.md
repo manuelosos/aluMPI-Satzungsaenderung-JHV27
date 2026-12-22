@@ -338,23 +338,29 @@ Die Kassenprüfer haben die Mitgliederversammlung über das Ergebnis der Kassenp
 **(1)**
 Die Mitgliederversammlung ist unabhängig von der Zahl der erschienenen Mitglieder beschlussfähig.
 Die außerordentliche Mitgliederversammlung ist nur beschlussfähig, wenn mindestens die Hälfte der Antragsteller anwesend ist.
-Personen, deren Stimmrecht übertragen wurde, gelten als anwesend.
 
 **(2)**
 Jedes Mitglied hat eine Stimme.
 Juristische Personen und Personengesellschaften sollen einen ständigen Vertreter sowie für den Fall seiner Verhinderung einen Stellvertreter benennen, der ihre Rechte in der Mitgliederversammlung wahrnimmt.
 
 **(3)**
+Jedes Mitglied kann sein Stimmrecht für eine bestimmte Mitgliederversammlung auf ein anderes Mitglied übertragen.
+Die Vollmacht ist vom übertragenden Mitglied selbst spätestens am Vortag in Textform beim Vorstand einzureichen; bei eigener Teilnahme ruht sie.
+Ein Mitglied kann höchstens zwei übertragene Stimmen ausüben; bei mehr Vollmachten gelten die zuerst eingegangenen.
+Übertragungen werden zu Versammlungsbeginn bekannt gegeben und in der Niederschrift festgehalten.
+Für Beschlussfähigkeit und Mehrheiten gelten Mitglieder als anwesend, die durch ein teilnehmendes Mitglied vertreten werden.
+
+**(4)**
 Die Mitgliederversammlung entscheidet mit der einfachen Mehrheit der abgegebenen Stimmen, bei Stimmengleichheit entscheidet der Vorstand.
 Stimmenthaltungen bleiben außer Betracht.
 Für Satzungsänderungen ist eine Mehrheit von zwei Dritteln, zur Auflösung des Vereins eine Mehrheit von drei Vierteln der abgegebenen Stimmen erforderlich.
 
-**(4)**
+**(5)**
 Abstimmungen erfolgen per Handzeichen, können aber jederzeit per Versammlungsbeschluss geheim abgehalten werden.
 Über die Verhandlungen und Beschlüsse der Mitgliederversammlung ist eine Niederschrift anzufertigen, die den Mitgliedern zur Verfügung gestellt werden muss.
 Diese Niederschrift ist vom im Vorhinein zu bestimmenden Protokollführer bzw. einer Protokollführerin und dem Versammlungsleiter bzw. der Versammlungsleiterin nach § 11 Abs. 5 zu unterzeichnen.
 
-**(5)**
+**(6)**
 Die Mitgliederversammlung beschließt über
 
 1. die Bestellung des Vorstandes,
@@ -395,6 +401,7 @@ Diese Mitgliederversammlung ist nur beschlussfähig, wenn ordnungsgemäß gelade
 Wird diese Mehrheit nicht erreicht, so ist vom Vorstand innerhalb von vier Wochen eine neue Mitgliederversammlung mit der gleichen Tagesordnung einzuberufen.
 Diese Mitgliederversammlung kann dann über die Auflösung des Vereins entscheiden, wenn mindestens fünf Mitgliederinnen und Mitglieder anwesend sind.
 Hierauf ist in der Einladung hinzuweisen.
+Abweichend von § 15 Abs. 3 werden vertretene Mitglieder bei der Feststellung der Anwesenheit in beiden Mitgliederversammlungen nicht mitgezählt.
 
 **(3)**
 Bei Auflösung des Vereins oder bei Wegfall steuerbegünstigter Zwecke sind der 1. bzw. die Vorsitzende und der bzw. die 2. Vorsitzende gemeinsam vertretungsberechtigte Liquidatoren.
