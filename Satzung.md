@@ -105,31 +105,24 @@ Weiterhin kann der Vorstand ein Mitglied ausschließen, das mit der Zahlung der 
 ## § 6 Beiträge
 
 **(1)**
-Jedes Mitglied hat einen Grundbeitrag zu entrichten.
-Höhe und Fälligkeit der Grundbeiträge werden durch die Mitgliederversammlung bestimmt.
-Der Beitrag kann auch 0 € betragen.
+Jedes Mitglied muss einen jährlichen Mitgliedsbeitrag zahlen, soweit es nicht von der Beitragspflicht befreit ist.
 
 **(2)**
-Zwischen dem Grundbeitrag natürlicher Personen einerseits und dem Grundbeitrag juristischer Personen sowie von Personengesellschaften andererseits darf unterschieden werden.
+Höhe, Fälligkeit und Zahlungsweise regelt eine Beitragsordnung.
+Diese wird von der Mitgliederversammlung beschlossen.
+Sie ist nicht Bestandteil der Satzung.
+Sie kann für bestimmte Mitgliedergruppen unterschiedliche Beiträge oder Beitragsfreiheit vorsehen.
+Sie kann die Mitglieder verpflichten, dem Verein ein SEPA-Lastschriftmandat zu erteilen.
 
 **(3)**
-Die Beitragszahlung ist eine Bringschuld.
-Sie soll möglichst im Bankeinzugsverfahren mittels Lastschrift erfolgen.
-Barzahlung ist nur in Ausnahmefällen möglich, über die der Vorstand entscheidet.
-Eventuelle Kosten, welche aufgrund nicht rechtzeitig oder falsch mitgeteilter Bankverbindungen entstehen, sind vom Mitglied zu tragen, soweit es diese zu vertreten hat.
+Fällig gewordene Beiträge werden bei Beendigung der Mitgliedschaft nicht erstattet.
 
 **(4)**
-Der Nachweis der ordnungsgemäßen Beitragszahlung obliegt dem Mitglied.
+Der Vorstand kann Beiträge im Einzelfall stunden, ermäßigen oder erlassen, wenn die Einziehung unbillig oder der Aufwand unverhältnismäßig wäre.
 
 **(5)**
-Der Vorstand kann rückständige Mitgliedsbeiträge erlassen, wenn deren Einziehung unbillig oder der für die Einziehung erforderliche Aufwand unverhältnismäßig hoch wäre.
-
-**(6)**
-Über die Grundbeiträge hinaus können die Mitglieder nach freiem Ermessen Förderbeiträge leisten.
-Erhöht ein Mitglied die regelmäßigen Zuwendungen über den Grundbeitrag hinaus mindestens um einen in der Beitragsordnung festzulegenden Betrag, ändert sich die Mitgliedschaft zu einer Fördermitgliedschaft.
-
-**(7)**
-Fördermitglieder unterliegen den gleichen Rechten und Pflichten, wie reguläre Mitglieder.
+Mitglieder können Fördermitglieder werden, indem sie sich zur Zahlung eines erhöhten Förderbeitrags nach der Beitragsordnung verpflichten.
+Ihre übrigen Rechte und Pflichten ändern sich dadurch nicht.
 
 
 ## § 7 Spenden
